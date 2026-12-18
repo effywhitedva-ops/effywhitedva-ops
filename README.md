@@ -1,4 +1,4 @@
-### Dr. Effy Viridis 🌌
+### Effy Viridis 🌌
 
 Investigadora independiente en astronomía y astrofísica, desde El Salvador. Soy doctora en medicina y construyo herramientas que explican la ciencia difícil con palabras sencillas.
 
