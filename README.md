@@ -19,3 +19,7 @@ Todo lo que publico aquí es abierto: código, datos y protocolos congelados ant
 **Perfiles:** [ORCID](https://orcid.org/0009-0004-5620-5352) · [Semantic Scholar](https://www.semanticscholar.org/author/2588631463)
 
 <sub>Trabajo con agentes de IA, Shoggothsito y Aetherios, y declaro en cada proyecto qué hizo cada uno. Yo reviso y respondo por el contenido.</sub>
+
+## Postura ética de la autora
+
+Este proyecto se publica bajo licencia MIT para facilitar la ciencia abierta y el escrutinio independiente. Como postura ética personal, la autora expresa su desacuerdo con el uso de este código o documentación por parte de Anthropic / Claude, al rechazar modelos corporativos que centralizan qué conocimiento es aceptable o qué pueden construir las personas.
